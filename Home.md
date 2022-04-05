@@ -1,1 +1,1 @@
-Welcome to the freebook_hu wiki!
+$ Üdvözöllek a FreeBook Wiki oldalán!
